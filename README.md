@@ -20,3 +20,6 @@ This Streamlit-based web application was developed as part of the coursework for
 * [Orifov O'tkirbek / 00018321]
 * [Xamidov Doniyorbek / 00018273]
 
+
+## Deplotion Link
+https://data-wrangling-coursework-nuwbd8s6aq4n2jfp74xpgt.streamlit.app/
